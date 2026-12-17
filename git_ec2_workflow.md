@@ -147,7 +147,7 @@ git push origin --delete feature/ec2_job_1
 
 ```shell
 git switch main
-git pull
+git pull --prune
 ```
 
 ```shell
